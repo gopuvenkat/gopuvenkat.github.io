@@ -42,5 +42,6 @@ for biological sequence prediction.
 My industry experience includes work on AI systems for translating
 natural-language requests into declarative queries. I completed an integrated
 Bachelor and Master of Technology in Computer Science and Engineering at
-[IIIT Bangalore](https://www.iiitb.ac.in/), where my master's thesis explored
+International Institute of Information Technology,
+Bangalore ([IIIT Bangalore](https://www.iiitb.ac.in/)), where my master's thesis explored
 enriching word representations using distributional thesauri.
