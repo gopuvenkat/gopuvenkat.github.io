@@ -27,9 +27,10 @@ latest_posts:
 ---
 
 I am a PhD student in the
-[Konrad Zuse School of Excellence in Learning and Intelligent Systems
-(ELIZA)](https://eliza.school/) and a member of the
-[Ubiquitous Knowledge Processing (UKP) Lab](https://www.informatik.tu-darmstadt.de/ukp/ukp_home/index.en.jsp)
+Konrad Zuse School of Excellence in Learning and Intelligent Systems
+([ELIZA](https://eliza.school/)) and a member of the
+Ubiquitous Knowledge Processing
+([UKP](https://www.informatik.tu-darmstadt.de/ukp/ukp_home/index.en.jsp)) Lab
 at TU Darmstadt. I am supervised by
 [Prof. Iryna Gurevych](https://www.informatik.tu-darmstadt.de/ukp/ukp_home/head_ukp/index.en.jsp)
 and co-supervised by [Prof. Valentin Hofmann](https://valentinhofmann.github.io/).
