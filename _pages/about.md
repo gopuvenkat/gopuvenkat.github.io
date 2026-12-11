@@ -2,7 +2,7 @@
 layout: about
 title: about
 permalink: /
-subtitle: Incoming PhD Student · <a href="https://www.informatik.tu-darmstadt.de/ukp/ukp_home/index.en.jsp">UKP Lab</a> · TU Darmstadt
+subtitle: PhD Student · <a href="https://www.informatik.tu-darmstadt.de/ukp/ukp_home/index.en.jsp">UKP Lab</a> · TU Darmstadt
 
 profile:
   align: right
@@ -26,22 +26,23 @@ latest_posts:
   enabled: false
 ---
 
-I am an incoming PhD student in the
+I am a PhD student in the
 [Konrad Zuse School of Excellence in Learning and Intelligent Systems
-(ELIZA)](https://eliza.school/) and will join the
+(ELIZA)](https://eliza.school/) and a member of the
 [Ubiquitous Knowledge Processing (UKP) Lab](https://www.informatik.tu-darmstadt.de/ukp/ukp_home/index.en.jsp)
-at TU Darmstadt on **15 December 2026**. I will be supervised by
-[Prof. Dr. Iryna Gurevych](https://www.informatik.tu-darmstadt.de/ukp/ukp_home/head_ukp/index.en.jsp)
+at TU Darmstadt. I am supervised by
+[Prof. Iryna Gurevych](https://www.informatik.tu-darmstadt.de/ukp/ukp_home/head_ukp/index.en.jsp)
 and co-supervised by [Prof. Valentin Hofmann](https://valentinhofmann.github.io/).
 
 My research interests lie in **natural language processing** and **machine
-learning**, with a particular focus on semantics, representation learning, 
-and language models. My previous research includes work on neural models
-for biological sequence prediction.
+learning**, particularly semantics, representation learning, and language
+models. Previously, I worked on lexical semantics, including distributional
+thesauri and hypernymy detection, as well as neural models for biological
+sequence prediction.
 
-My industry experience includes work on AI systems for translating
-natural-language requests into declarative queries. I completed an integrated
-Bachelor and Master of Technology in Computer Science and Engineering at
-International Institute of Information Technology,
-Bangalore ([IIIT Bangalore](https://www.iiitb.ac.in/)), where my master's thesis explored
+Before my PhD, I worked at Oracle on AI systems that translate
+natural-language requests into declarative queries. I hold an integrated
+Bachelor and Master of Technology in Computer Science and Engineering from the
+International Institute of Information Technology, Bangalore
+([IIIT Bangalore](https://www.iiitb.ac.in/)), where my master's thesis explored
 enriching word representations using distributional thesauri.
