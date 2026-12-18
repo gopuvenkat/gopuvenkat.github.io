@@ -13,7 +13,7 @@ contact_note: >
   <a href="https://github.com/gopuvenkat" target="_blank" rel="noopener noreferrer">GitHub (@gopuvenkat)</a>.
   I am always happy to connect about research and collaboration.
 description: > # the ">" symbol means to ignore newlines until "footer_text:"
-  Academic website of Gopalakrishnan Venkatesh, an incoming ELIZA PhD student joining the UKP Lab at TU Darmstadt in December 2026.
+  Academic website of Gopalakrishnan Venkatesh, an ELIZA PhD student in the UKP Lab at TU Darmstadt.
 footer_text: >
   Built with <a href="https://jekyllrb.com/" target="_blank">Jekyll</a> and the <a href="https://github.com/alshedivat/al-folio">al-folio</a> theme.
   Hosted by <a href="https://pages.github.com/" target="_blank">GitHub Pages</a>.
@@ -192,23 +192,6 @@ exclude:
   - lighthouse_results/
   - package.json
   - package-lock.json
-  - _pages/about_einstein.md
-  - _pages/blog.md
-  - _pages/books.md
-  - _pages/dropdown.md
-  - _pages/profiles.md
-  - _pages/projects.md
-  - _pages/teaching.md
-  - _books/
-  - _posts/
-  - _projects/
-  - _teachings/
-  - assets/html/relativity.html
-  - assets/img/prof_pic.jpg
-  - assets/img/prof_pic_color.png
-  - assets/json/resume.json
-  - assets/pdf/example_pdf.pdf
-  - assets/rendercv/rendercv_output/Albert_Einstein_CV.pdf
   - purgecss.config.js
   - README.md
   - readme_preview/
